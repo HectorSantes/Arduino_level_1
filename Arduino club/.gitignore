@@ -1,0 +1,62 @@
+# =========================
+# Ejecutables y binarios
+# =========================
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+
+# =========================
+# Archivos comprimidos
+# =========================
+*.zip
+*.rar
+*.7z
+
+# =========================
+# Simuladores y programas completos
+# =========================
+UnoArduSim*/
+Q2WDBotSim*/
+*.app
+
+# =========================
+# Librerías compiladas / externas
+# =========================
+lib/
+libs/
+libraries/
+Include_3rdParty/
+Include_Sys/
+
+# =========================
+# Archivos generados / temporales
+# =========================
+*.log
+*.tmp
+*.cache
+
+# =========================
+# PDFs grandes (opcional)
+# =========================
+*.pdf
+
+# =========================
+# IDEs y sistemas
+# =========================
+.vscode/
+.idea/
+*.code-workspace
+
+# =========================
+# Windows
+# =========================
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Carpetas específicas del proyecto
+# (ajusta si es necesario)
+# =========================
+1. Software/
